@@ -1,0 +1,35 @@
+/* Reset inicial */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #1f0c53;
+    color: white;
+}
+
+.produtos {
+    display: flex;
+    gap: 20px;
+    /* espaço entre os cards*/
+    flex-wrap: wrap;
+    /* quebra de linha no celular */
+}
+
+.card {
+    flex: 1;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
